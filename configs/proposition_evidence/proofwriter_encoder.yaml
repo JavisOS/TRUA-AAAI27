@@ -1,0 +1,29 @@
+# ProofWriter Vanilla FT configuration
+
+dataset: proofwriter
+root: data/proofwriter/raw/proofwriter-dataset-V2020.12.3
+model_name: microsoft/deberta-v3-base
+local_files_only: false
+
+core_type: encoder
+lambda_evidence: 0.0
+train_depths: "0,1,2"
+test_depths: "3,5"
+train_qdeps: ""
+test_qdeps: ""
+
+limit_train: 0
+limit_test: 0
+epochs: 10
+batch_size: 16
+lr: 0.00002
+max_sents: 32
+max_len: 512
+allow_input_truncation: false
+freeze_encoder: false
+
+validation_fraction: 0.1
+validation_seed: 2027
+cpu: false
+seed: 42
+out: outputs/proofwriter_encoder_seed_42.json

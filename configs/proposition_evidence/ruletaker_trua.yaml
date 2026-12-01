@@ -1,0 +1,36 @@
+# RuleTaker TRUA training configuration
+
+dataset: ruletaker_raw
+root: data/rule-reasoning-dataset-V2020.2.5.0/original
+model_name: microsoft/deberta-v3-base
+local_files_only: false
+
+core_type: trua
+relation_channels: 8
+use_relation_conditioning: true
+use_goal_guidance: true
+use_query_anchor: true
+use_aggregation_branch: true
+use_step_branch: true
+
+lambda_evidence: 1.0
+train_depths: "1,2"
+test_depths: "1,2,3,5"
+train_qdeps: "1,2"
+test_qdeps: "1,2,3,4,5"
+
+limit_train: 0
+limit_test: 0
+epochs: 10
+batch_size: 16
+lr: 0.00002
+max_sents: 32
+max_len: 512
+allow_input_truncation: false
+freeze_encoder: false
+
+validation_fraction: 0.1
+validation_seed: 2027
+cpu: false
+seed: 42
+out: outputs/ruletaker_trua_seed_42.json

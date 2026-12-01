@@ -1,0 +1,1150 @@
+{
+  "A": {
+    "0": {
+      "selected_epoch": 9,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6580259222333001,
+          "correct": 660,
+          "n": 1003,
+          "transition_at_1": 0.4642177388656262,
+          "transition_hits": 2439,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6727748691099477,
+          "correct": 771,
+          "n": 1146,
+          "transition_at_1": 0.4995571302037201,
+          "transition_hits": 2820,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.4369747899159664,
+            "correct": 52,
+            "n": 119,
+            "transition_at_1": 0.35072815533980584,
+            "transition_hits": 289,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9210526315789473,
+            "correct": 35,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7238095238095238,
+            "correct": 76,
+            "n": 105,
+            "transition_at_1": 0.9682539682539683,
+            "transition_hits": 305,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8315789473684211,
+            "correct": 158,
+            "n": 190,
+            "transition_at_1": 0.7111716621253406,
+            "transition_hits": 522,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7586206896551724,
+            "correct": 132,
+            "n": 174,
+            "transition_at_1": 0.5675324675324676,
+            "transition_hits": 437,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.7009345794392523,
+            "correct": 75,
+            "n": 107,
+            "transition_at_1": 0.4798464491362764,
+            "transition_hits": 250,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.625,
+            "correct": 90,
+            "n": 144,
+            "transition_at_1": 0.45576407506702415,
+            "transition_hits": 340,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5466666666666666,
+            "correct": 82,
+            "n": 150,
+            "transition_at_1": 0.37155963302752293,
+            "transition_hits": 324,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5966386554621849,
+            "correct": 71,
+            "n": 119,
+            "transition_at_1": 0.3519695044472681,
+            "transition_hits": 277,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "1": {
+      "selected_epoch": 9,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6929212362911267,
+          "correct": 695,
+          "n": 1003,
+          "transition_at_1": 0.4684050247430529,
+          "transition_hits": 2461,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.7085514834205934,
+          "correct": 812,
+          "n": 1146,
+          "transition_at_1": 0.503985828166519,
+          "transition_hits": 2845,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.5126050420168067,
+            "correct": 61,
+            "n": 119,
+            "transition_at_1": 0.3276699029126214,
+            "transition_hits": 270,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9473684210526315,
+            "correct": 36,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7714285714285715,
+            "correct": 81,
+            "n": 105,
+            "transition_at_1": 0.9777777777777777,
+            "transition_hits": 308,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8789473684210526,
+            "correct": 167,
+            "n": 190,
+            "transition_at_1": 0.7016348773841962,
+            "transition_hits": 515,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7873563218390804,
+            "correct": 137,
+            "n": 174,
+            "transition_at_1": 0.587012987012987,
+            "transition_hits": 452,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.7570093457943925,
+            "correct": 81,
+            "n": 107,
+            "transition_at_1": 0.5047984644913628,
+            "transition_hits": 263,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.625,
+            "correct": 90,
+            "n": 144,
+            "transition_at_1": 0.45576407506702415,
+            "transition_hits": 340,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5733333333333334,
+            "correct": 86,
+            "n": 150,
+            "transition_at_1": 0.40022935779816515,
+            "transition_hits": 349,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.6134453781512605,
+            "correct": 73,
+            "n": 119,
+            "transition_at_1": 0.34561626429479037,
+            "transition_hits": 272,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "42": {
+      "selected_epoch": 8,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6390827517447657,
+          "correct": 641,
+          "n": 1003,
+          "transition_at_1": 0.4535591929958127,
+          "transition_hits": 2383,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6649214659685864,
+          "correct": 762,
+          "n": 1146,
+          "transition_at_1": 0.4894596988485385,
+          "transition_hits": 2763,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.44537815126050423,
+            "correct": 53,
+            "n": 119,
+            "transition_at_1": 0.3131067961165049,
+            "transition_hits": 258,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 1.0,
+            "correct": 38,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7904761904761904,
+            "correct": 83,
+            "n": 105,
+            "transition_at_1": 0.9650793650793651,
+            "transition_hits": 304,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8368421052631579,
+            "correct": 159,
+            "n": 190,
+            "transition_at_1": 0.726158038147139,
+            "transition_hits": 533,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.764367816091954,
+            "correct": 133,
+            "n": 174,
+            "transition_at_1": 0.5792207792207792,
+            "transition_hits": 446,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.6542056074766355,
+            "correct": 70,
+            "n": 107,
+            "transition_at_1": 0.4798464491362764,
+            "transition_hits": 250,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.5555555555555556,
+            "correct": 80,
+            "n": 144,
+            "transition_at_1": 0.4450402144772118,
+            "transition_hits": 332,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5133333333333333,
+            "correct": 77,
+            "n": 150,
+            "transition_at_1": 0.3669724770642202,
+            "transition_hits": 320,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5798319327731093,
+            "correct": 69,
+            "n": 119,
+            "transition_at_1": 0.31003811944091486,
+            "transition_hits": 244,
+            "transition_total": 787
+          }
+        }
+      }
+    }
+  },
+  "B": {
+    "0": {
+      "selected_epoch": 4,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.5204386839481555,
+          "correct": 522,
+          "n": 1003,
+          "transition_at_1": 0.14998096688237533,
+          "transition_hits": 788,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.56282722513089,
+          "correct": 645,
+          "n": 1146,
+          "transition_at_1": 0.15801594331266608,
+          "transition_hits": 892,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.40336134453781514,
+            "correct": 48,
+            "n": 119,
+            "transition_at_1": 0.10800970873786407,
+            "transition_hits": 89,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9210526315789473,
+            "correct": 35,
+            "n": 38,
+            "transition_at_1": 0.17105263157894737,
+            "transition_hits": 13,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.8380952380952381,
+            "correct": 88,
+            "n": 105,
+            "transition_at_1": 0.28888888888888886,
+            "transition_hits": 91,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.6947368421052632,
+            "correct": 132,
+            "n": 190,
+            "transition_at_1": 0.21934604904632152,
+            "transition_hits": 161,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.6724137931034483,
+            "correct": 117,
+            "n": 174,
+            "transition_at_1": 0.17402597402597403,
+            "transition_hits": 134,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.411214953271028,
+            "correct": 44,
+            "n": 107,
+            "transition_at_1": 0.18809980806142035,
+            "transition_hits": 98,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.4722222222222222,
+            "correct": 68,
+            "n": 144,
+            "transition_at_1": 0.14209115281501342,
+            "transition_hits": 106,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.38,
+            "correct": 57,
+            "n": 150,
+            "transition_at_1": 0.12958715596330275,
+            "transition_hits": 113,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.47058823529411764,
+            "correct": 56,
+            "n": 119,
+            "transition_at_1": 0.11054637865311309,
+            "transition_hits": 87,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "1": {
+      "selected_epoch": 8,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.5613160518444666,
+          "correct": 563,
+          "n": 1003,
+          "transition_at_1": 0.1606395127521888,
+          "transition_hits": 844,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.5977312390924956,
+          "correct": 685,
+          "n": 1146,
+          "transition_at_1": 0.1679362267493357,
+          "transition_hits": 948,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.3697478991596639,
+            "correct": 44,
+            "n": 119,
+            "transition_at_1": 0.12378640776699029,
+            "transition_hits": 102,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9473684210526315,
+            "correct": 36,
+            "n": 38,
+            "transition_at_1": 0.21052631578947367,
+            "transition_hits": 16,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.819047619047619,
+            "correct": 86,
+            "n": 105,
+            "transition_at_1": 0.27936507936507937,
+            "transition_hits": 88,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.7052631578947368,
+            "correct": 134,
+            "n": 190,
+            "transition_at_1": 0.22343324250681199,
+            "transition_hits": 164,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.6551724137931034,
+            "correct": 114,
+            "n": 174,
+            "transition_at_1": 0.2012987012987013,
+            "transition_hits": 155,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.5327102803738317,
+            "correct": 57,
+            "n": 107,
+            "transition_at_1": 0.1746641074856046,
+            "transition_hits": 91,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.5277777777777778,
+            "correct": 76,
+            "n": 144,
+            "transition_at_1": 0.15415549597855227,
+            "transition_hits": 115,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.4666666666666667,
+            "correct": 70,
+            "n": 150,
+            "transition_at_1": 0.13876146788990826,
+            "transition_hits": 121,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5714285714285714,
+            "correct": 68,
+            "n": 119,
+            "transition_at_1": 0.12198221092757307,
+            "transition_hits": 96,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "42": {
+      "selected_epoch": 5,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6450648055832503,
+          "correct": 647,
+          "n": 1003,
+          "transition_at_1": 0.1724400456794823,
+          "transition_hits": 906,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6675392670157068,
+          "correct": 765,
+          "n": 1146,
+          "transition_at_1": 0.1837023914968999,
+          "transition_hits": 1037,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.4957983193277311,
+            "correct": 59,
+            "n": 119,
+            "transition_at_1": 0.12135922330097088,
+            "transition_hits": 100,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 1.0,
+            "correct": 38,
+            "n": 38,
+            "transition_at_1": 0.23684210526315788,
+            "transition_hits": 18,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7619047619047619,
+            "correct": 80,
+            "n": 105,
+            "transition_at_1": 0.35873015873015873,
+            "transition_hits": 113,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8,
+            "correct": 152,
+            "n": 190,
+            "transition_at_1": 0.2438692098092643,
+            "transition_hits": 179,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7528735632183908,
+            "correct": 131,
+            "n": 174,
+            "transition_at_1": 0.20909090909090908,
+            "transition_hits": 161,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.6728971962616822,
+            "correct": 72,
+            "n": 107,
+            "transition_at_1": 0.15738963531669867,
+            "transition_hits": 82,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.6111111111111112,
+            "correct": 88,
+            "n": 144,
+            "transition_at_1": 0.1742627345844504,
+            "transition_hits": 130,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5133333333333333,
+            "correct": 77,
+            "n": 150,
+            "transition_at_1": 0.16743119266055045,
+            "transition_hits": 146,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5714285714285714,
+            "correct": 68,
+            "n": 119,
+            "transition_at_1": 0.1372299872935197,
+            "transition_hits": 108,
+            "transition_total": 787
+          }
+        }
+      }
+    }
+  },
+  "C": {
+    "0": {
+      "selected_epoch": 6,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6719840478564307,
+          "correct": 674,
+          "n": 1003,
+          "transition_at_1": 0.4356680624286258,
+          "transition_hits": 2289,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6910994764397905,
+          "correct": 792,
+          "n": 1146,
+          "transition_at_1": 0.47316209034543844,
+          "transition_hits": 2671,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.4789915966386555,
+            "correct": 57,
+            "n": 119,
+            "transition_at_1": 0.2766990291262136,
+            "transition_hits": 228,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.8421052631578947,
+            "correct": 32,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.819047619047619,
+            "correct": 86,
+            "n": 105,
+            "transition_at_1": 0.9714285714285714,
+            "transition_hits": 306,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8368421052631579,
+            "correct": 159,
+            "n": 190,
+            "transition_at_1": 0.6948228882833788,
+            "transition_hits": 510,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7586206896551724,
+            "correct": 132,
+            "n": 174,
+            "transition_at_1": 0.5584415584415584,
+            "transition_hits": 430,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.7383177570093458,
+            "correct": 79,
+            "n": 107,
+            "transition_at_1": 0.4856046065259117,
+            "transition_hits": 253,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.6458333333333334,
+            "correct": 93,
+            "n": 144,
+            "transition_at_1": 0.4410187667560322,
+            "transition_hits": 329,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5333333333333333,
+            "correct": 80,
+            "n": 150,
+            "transition_at_1": 0.35091743119266056,
+            "transition_hits": 306,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.6218487394957983,
+            "correct": 74,
+            "n": 119,
+            "transition_at_1": 0.2960609911054638,
+            "transition_hits": 233,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "1": {
+      "selected_epoch": 6,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6590229312063809,
+          "correct": 661,
+          "n": 1003,
+          "transition_at_1": 0.46497906357061286,
+          "transition_hits": 2443,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6788830715532286,
+          "correct": 778,
+          "n": 1146,
+          "transition_at_1": 0.4997342781222321,
+          "transition_hits": 2821,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.47058823529411764,
+            "correct": 56,
+            "n": 119,
+            "transition_at_1": 0.3131067961165049,
+            "transition_hits": 258,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 1.0,
+            "correct": 38,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7523809523809524,
+            "correct": 79,
+            "n": 105,
+            "transition_at_1": 0.9587301587301588,
+            "transition_hits": 302,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8157894736842105,
+            "correct": 155,
+            "n": 190,
+            "transition_at_1": 0.7397820163487738,
+            "transition_hits": 543,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7816091954022989,
+            "correct": 136,
+            "n": 174,
+            "transition_at_1": 0.5818181818181818,
+            "transition_hits": 448,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.616822429906542,
+            "correct": 66,
+            "n": 107,
+            "transition_at_1": 0.4798464491362764,
+            "transition_hits": 250,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.625,
+            "correct": 90,
+            "n": 144,
+            "transition_at_1": 0.4865951742627346,
+            "transition_hits": 363,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5466666666666666,
+            "correct": 82,
+            "n": 150,
+            "transition_at_1": 0.3795871559633027,
+            "transition_hits": 331,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.6386554621848739,
+            "correct": 76,
+            "n": 119,
+            "transition_at_1": 0.3176620076238882,
+            "transition_hits": 250,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "42": {
+      "selected_epoch": 8,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6829511465603191,
+          "correct": 685,
+          "n": 1003,
+          "transition_at_1": 0.49448039588884657,
+          "transition_hits": 2598,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.7050610820244329,
+          "correct": 808,
+          "n": 1146,
+          "transition_at_1": 0.5270150575730735,
+          "transition_hits": 2975,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.5294117647058824,
+            "correct": 63,
+            "n": 119,
+            "transition_at_1": 0.34951456310679613,
+            "transition_hits": 288,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 1.0,
+            "correct": 38,
+            "n": 38,
+            "transition_at_1": 1.0,
+            "transition_hits": 76,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.8095238095238095,
+            "correct": 85,
+            "n": 105,
+            "transition_at_1": 0.9555555555555556,
+            "transition_hits": 301,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.8473684210526315,
+            "correct": 161,
+            "n": 190,
+            "transition_at_1": 0.7370572207084468,
+            "transition_hits": 541,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7931034482758621,
+            "correct": 138,
+            "n": 174,
+            "transition_at_1": 0.6142857142857143,
+            "transition_hits": 473,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.719626168224299,
+            "correct": 77,
+            "n": 107,
+            "transition_at_1": 0.5355086372360844,
+            "transition_hits": 279,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.6111111111111112,
+            "correct": 88,
+            "n": 144,
+            "transition_at_1": 0.49195710455764075,
+            "transition_hits": 367,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5666666666666667,
+            "correct": 85,
+            "n": 150,
+            "transition_at_1": 0.41284403669724773,
+            "transition_hits": 360,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.6134453781512605,
+            "correct": 73,
+            "n": 119,
+            "transition_at_1": 0.3684879288437103,
+            "transition_hits": 290,
+            "transition_total": 787
+          }
+        }
+      }
+    }
+  },
+  "D": {
+    "0": {
+      "selected_epoch": 9,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6331006979062812,
+          "correct": 635,
+          "n": 1003,
+          "transition_at_1": 0.18937952036543587,
+          "transition_hits": 995,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6561954624781849,
+          "correct": 752,
+          "n": 1146,
+          "transition_at_1": 0.2015943312666076,
+          "transition_hits": 1138,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.5126050420168067,
+            "correct": 61,
+            "n": 119,
+            "transition_at_1": 0.1407766990291262,
+            "transition_hits": 116,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9473684210526315,
+            "correct": 36,
+            "n": 38,
+            "transition_at_1": 0.5131578947368421,
+            "transition_hits": 39,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7714285714285715,
+            "correct": 81,
+            "n": 105,
+            "transition_at_1": 0.33015873015873015,
+            "transition_hits": 104,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.7526315789473684,
+            "correct": 143,
+            "n": 190,
+            "transition_at_1": 0.25340599455040874,
+            "transition_hits": 186,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.7528735632183908,
+            "correct": 131,
+            "n": 174,
+            "transition_at_1": 0.22597402597402597,
+            "transition_hits": 174,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.616822429906542,
+            "correct": 66,
+            "n": 107,
+            "transition_at_1": 0.2072936660268714,
+            "transition_hits": 108,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.6180555555555556,
+            "correct": 89,
+            "n": 144,
+            "transition_at_1": 0.19168900804289543,
+            "transition_hits": 143,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.49333333333333335,
+            "correct": 74,
+            "n": 150,
+            "transition_at_1": 0.17087155963302753,
+            "transition_hits": 149,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5966386554621849,
+            "correct": 71,
+            "n": 119,
+            "transition_at_1": 0.15120711562897077,
+            "transition_hits": 119,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "1": {
+      "selected_epoch": 4,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.5603190428713859,
+          "correct": 562,
+          "n": 1003,
+          "transition_at_1": 0.1872858774267225,
+          "transition_hits": 984,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.5898778359511344,
+          "correct": 676,
+          "n": 1146,
+          "transition_at_1": 0.19946855624446413,
+          "transition_hits": 1126,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.47058823529411764,
+            "correct": 56,
+            "n": 119,
+            "transition_at_1": 0.14199029126213591,
+            "transition_hits": 117,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9210526315789473,
+            "correct": 35,
+            "n": 38,
+            "transition_at_1": 0.5,
+            "transition_hits": 38,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7523809523809524,
+            "correct": 79,
+            "n": 105,
+            "transition_at_1": 0.33015873015873015,
+            "transition_hits": 104,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.7210526315789474,
+            "correct": 137,
+            "n": 190,
+            "transition_at_1": 0.2574931880108992,
+            "transition_hits": 189,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.6206896551724138,
+            "correct": 108,
+            "n": 174,
+            "transition_at_1": 0.22207792207792207,
+            "transition_hits": 171,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.5700934579439252,
+            "correct": 61,
+            "n": 107,
+            "transition_at_1": 0.2034548944337812,
+            "transition_hits": 106,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.4375,
+            "correct": 63,
+            "n": 144,
+            "transition_at_1": 0.18900804289544235,
+            "transition_hits": 141,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.49333333333333335,
+            "correct": 74,
+            "n": 150,
+            "transition_at_1": 0.1628440366972477,
+            "transition_hits": 142,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5294117647058824,
+            "correct": 63,
+            "n": 119,
+            "transition_at_1": 0.14993646759847523,
+            "transition_hits": 118,
+            "transition_total": 787
+          }
+        }
+      }
+    },
+    "42": {
+      "selected_epoch": 6,
+      "test": {
+        "heldout_4_10": {
+          "accuracy": 0.6021934197407777,
+          "correct": 604,
+          "n": 1003,
+          "transition_at_1": 0.17224971450323562,
+          "transition_hits": 905,
+          "transition_total": 5254
+        },
+        "overall": {
+          "accuracy": 0.6265270506108203,
+          "correct": 718,
+          "n": 1146,
+          "transition_at_1": 0.18476527900797166,
+          "transition_hits": 1043,
+          "transition_total": 5645
+        },
+        "per_length": {
+          "10": {
+            "accuracy": 0.47058823529411764,
+            "correct": 56,
+            "n": 119,
+            "transition_at_1": 0.125,
+            "transition_hits": 103,
+            "transition_total": 824
+          },
+          "2": {
+            "accuracy": 0.9210526315789473,
+            "correct": 35,
+            "n": 38,
+            "transition_at_1": 0.5394736842105263,
+            "transition_hits": 41,
+            "transition_total": 76
+          },
+          "3": {
+            "accuracy": 0.7523809523809524,
+            "correct": 79,
+            "n": 105,
+            "transition_at_1": 0.30793650793650795,
+            "transition_hits": 97,
+            "transition_total": 315
+          },
+          "4": {
+            "accuracy": 0.7947368421052632,
+            "correct": 151,
+            "n": 190,
+            "transition_at_1": 0.24250681198910082,
+            "transition_hits": 178,
+            "transition_total": 734
+          },
+          "5": {
+            "accuracy": 0.6839080459770115,
+            "correct": 119,
+            "n": 174,
+            "transition_at_1": 0.1987012987012987,
+            "transition_hits": 153,
+            "transition_total": 770
+          },
+          "6": {
+            "accuracy": 0.5327102803738317,
+            "correct": 57,
+            "n": 107,
+            "transition_at_1": 0.19193857965451055,
+            "transition_hits": 100,
+            "transition_total": 521
+          },
+          "7": {
+            "accuracy": 0.5694444444444444,
+            "correct": 82,
+            "n": 144,
+            "transition_at_1": 0.17828418230563003,
+            "transition_hits": 133,
+            "transition_total": 746
+          },
+          "8": {
+            "accuracy": 0.5133333333333333,
+            "correct": 77,
+            "n": 150,
+            "transition_at_1": 0.14908256880733944,
+            "transition_hits": 130,
+            "transition_total": 872
+          },
+          "9": {
+            "accuracy": 0.5210084033613446,
+            "correct": 62,
+            "n": 119,
+            "transition_at_1": 0.1372299872935197,
+            "transition_hits": 108,
+            "transition_total": 787
+          }
+        }
+      }
+    }
+  }
+}

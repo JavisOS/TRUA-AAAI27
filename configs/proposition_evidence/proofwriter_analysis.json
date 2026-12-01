@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "run_root": "outputs/proofwriter_matched",
+  "prepared_root": "outputs/proofwriter_prepared",
+  "data_root": "data/proofwriter/raw/proofwriter-dataset-V2020.12.3",
+  "models": [
+    "trua",
+    "content_matched"
+  ],
+  "backbone": "bert-base-uncased",
+  "seeds": [
+    0,
+    1,
+    42
+  ],
+  "evaluation_batch_size": 16,
+  "prediction_labels": [
+    "false",
+    "true",
+    "unknown"
+  ],
+  "mode": "reuse_reload_verified_predictions",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 2026,
+  "bootstrap_unit": "original_context",
+  "expected_deletion_pairs": 2491,
+  "expected_deep_before_deduplication": 8498,
+  "checkpoint_selection": "Original development answer accuracy; Evidence@1 only for exact ties. No reselection.",
+  "metric_definitions": {
+    "A_primary": [
+      "answer_accuracy",
+      "any_complete_reference_support_at_10"
+    ],
+    "A_secondary": [
+      "evidence_at_1",
+      "candidate/support size diagnostics",
+      "depth breakdown"
+    ],
+    "B_primary": "P: both edits correct on each seed common-original-correct set",
+    "B_secondary": [
+      "D",
+      "I",
+      "whole-pool J"
+    ]
+  }
+}

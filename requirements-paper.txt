@@ -1,0 +1,11 @@
+# Exact environment used for the paper-aligned experiment matrix.
+networkx==3.4.2
+numpy==2.2.6
+PyYAML==6.0.3
+sentencepiece==0.2.1
+tokenizers==0.22.2
+torch==2.9.1
+tqdm==4.67.3
+transformers==4.57.4
+pytest==9.1.1
+matplotlib==3.10.8

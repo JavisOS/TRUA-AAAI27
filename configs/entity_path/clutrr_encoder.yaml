@@ -1,0 +1,22 @@
+# CLUTRR transformer baseline training configuration
+
+core_type: encoder
+model_type: deberta-v3
+model_name_or_path: microsoft/deberta-v3-base
+epochs: 10
+lr: 0.00002
+batch_size: 16
+eval_batch_size: 32
+num_workers: 0
+
+root: data
+dataset: data_089907f8
+
+gpus: "0"
+seed: 42
+
+validation_fraction: 0.0
+external_validation_root: data
+external_validation_dataset: data_db9b8f04
+validation_selection_metric: unseen_4_10
+checkpoint_selection: validation
