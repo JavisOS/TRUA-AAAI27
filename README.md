@@ -1,6 +1,6 @@
 # Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text
 
-Code for the AAAI-27 paper.
+Code for the AAAI-27 paper. [Project repository](https://github.com/JavisOS/TRUA-AAAI27)
 
 **Yao Wang, Katsumi Inoue, Weiqun Wang, Kun Gao**
 
@@ -16,10 +16,12 @@ units cover every premise of a reference proof.
 
 ## Install
 
-Use Python 3.10 and a PyTorch build appropriate for your CUDA environment. Run
-the following commands from the repository directory.
+Use Python 3.10 and a PyTorch build appropriate for your CUDA environment.
+Clone the repository and install the dependencies.
 
 ```bash
+git clone https://github.com/JavisOS/TRUA-AAAI27.git
+cd TRUA-AAAI27
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
